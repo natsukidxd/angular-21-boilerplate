@@ -162,7 +162,3 @@ The production build is output to `dist/angular-21-boilerplate/`. It includes:
 | `src/environments/environment.prod.ts`   | Production    |
 
 The `production` flag controls whether the fake backend interceptor is registered. Set it to `true` for production deployments with a real API.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
